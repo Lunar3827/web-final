@@ -20,7 +20,7 @@ async function loadPlusOne(query) {
     //    예(공공데이터포털 TourAPI 대전 관광지, 요청 값은 활용가이드 최신판에서 확인):
     const url = "https://www.googleapis.com/books/v1/volumes?q=" +
       encodeURIComponent(searchQuery) +
-      "&maxResults=10&key=" +
+      "&maxResults=15&key=" +
       encodeURIComponent(key);
     // 2. 불러오기: const data = await fetchJSON(url);  (XML만 주는 API는 fetchXML(url, "item"))
 
