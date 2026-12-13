@@ -14,12 +14,14 @@ async function loadPlusOne(query) {
     return;
   }
 
+  // 출처: MDN String.prototype.trim()
   const searchQuery = query && query.trim() ? query.trim() : "dune";
 
   setState(result, "loading", "불러오는 중입니다.");
   try {
     // 1. 주소 조립: 키는 위의 key를 넣고(공공데이터포털은 Encoding 키 그대로), 입력값은 encodeURIComponent로 감쌉니다.
     //    예(공공데이터포털 TourAPI 대전 관광지, 요청 값은 활용가이드 최신판에서 확인):
+    // 출처: MDN encodeURIComponent()
     const url = "https://www.googleapis.com/books/v1/volumes?q=" +
       encodeURIComponent(searchQuery) +
       "&maxResults=15&key=" +
@@ -41,19 +43,22 @@ async function loadPlusOne(query) {
     for (let i = 0; i < items.length; i++) {
       const info = items[i].volumeInfo || {};
       const title = escapeHTML(info.title || "제목 없음");
+      // 출처: MDN Array.prototype.join()
       const authors = escapeHTML(
         info.authors && info.authors.length > 0 ? info.authors.join(", ") : "저자 미상"
       );
       const rawThumb =
         (info.imageLinks && (info.imageLinks.thumbnail || info.imageLinks.smallThumbnail)) || "";
+      // 출처: MDN String.prototype.replace()
       const thumbUrl = rawThumb ? escapeHTML(rawThumb.replace(/^http:\/\//i, "https://")) : "";
 
       html += '<article class="book-item" data-index="' + i + '">';
       if (thumbUrl) {
+        // 출처: MDN HTML img loading attribute (lazy)
         html +=
           '<div class="book-thumb"><img src="' +
           thumbUrl +
-          '" alt="' + 
+          '" alt="' +
           title +
           ' 표지" loading="lazy"></div>';
       } else {
@@ -79,6 +84,7 @@ function openBookDialog(index) {
 
   const info = item.volumeInfo || {};
   const title = escapeHTML(info.title || "제목 없음");
+  // 출처: MDN Array.prototype.join()
   const authors = escapeHTML(
     info.authors && info.authors.length > 0 ? info.authors.join(", ") : "저자 미상"
   );
@@ -86,9 +92,10 @@ function openBookDialog(index) {
   const publishedDate = escapeHTML(info.publishedDate || "");
   const rawThumb =
     (info.imageLinks && (info.imageLinks.thumbnail || info.imageLinks.smallThumbnail)) || "";
+  // 출처: MDN String.prototype.replace()
   const thumbUrl = rawThumb ? escapeHTML(rawThumb.replace(/^http:\/\//i, "https://")) : "";
 
-  // 출처: MDN String.prototype.replace() (HTML 태그 및 연속 공백 정리)
+  // 출처: MDN String.prototype.replace(), String.prototype.trim() (HTML 태그 및 연속 공백 정리)
   const rawDesc = info.description
     ? info.description.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim()
     : "제공되는 줄거리 정보가 없습니다.";
@@ -121,6 +128,7 @@ function initDialog() {
       // 출처: MDN Element.closest()
       const card = event.target.closest(".book-item");
       if (!card) return;
+      // 출처: MDN Number(), Element.getAttribute()
       const index = Number(card.getAttribute("data-index"));
       openBookDialog(index);
     });
@@ -128,6 +136,7 @@ function initDialog() {
 
   if (closeBtn && dialog) {
     closeBtn.addEventListener("click", function () {
+      // 출처: MDN HTMLDialogElement.close()
       dialog.close();
     });
   }
@@ -135,6 +144,7 @@ function initDialog() {
   if (dialog) {
     dialog.addEventListener("click", function (event) {
       if (event.target === dialog) {
+        // 출처: MDN HTMLDialogElement.close()
         dialog.close();
       }
     });
@@ -150,6 +160,7 @@ function initSearch() {
   if (form && input) {
     form.addEventListener("submit", function (event) {
       event.preventDefault();
+      // 출처: MDN String.prototype.trim()
       const keyword = input.value.trim();
       if (keyword === "") {
         setState(result, "empty", "검색어를 입력해 주세요.");
@@ -162,6 +173,7 @@ function initSearch() {
 
   if (recBtn) {
     recBtn.addEventListener("click", function () {
+      // 출처: MDN Element.getAttribute()
       const recQuery = recBtn.getAttribute("data-query") || "dune";
       if (input) {
         input.value = recQuery;
