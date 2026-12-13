@@ -18,7 +18,7 @@
 ## 사용 API
 | API | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 쓰는 페이지 |
 |---|---|---|---|---|
-| TMDB | TiVo | | TMDB_KEY | 보드, 상세, 박스오피스(포스터) |
+| TMDB | TiVo | https://api.themoviedb.org/3/search/movie?api_key=e03e1f2cb4e752e050f9f9e1ac8c6380&language=ko-KR&query= | TMDB_KEY | 보드, 상세, 박스오피스(포스터) |
 | KOBIS | 영화진흥위원회 | | KOBIS_KEY | 박스오피스 |
 | Goodle Books | Google | https://www.googleapis.com/books/v1/volumes?q=%22%22&key=AIzaSyDHf13fXJVq1r_pLq_TAIonZx6xvIaY_sg | GOOGLE_BOOKS_KEY | 플러스원 |
 
