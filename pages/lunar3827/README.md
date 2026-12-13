@@ -5,7 +5,7 @@
 ## 쓰는 API
 | API 이름 | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 발급처와 승인 시간 |
 |---|---|---|---|---|
-| GOOGLE BOOKS API | GOOGLE | | | |
+| GOOGLE BOOKS API | GOOGLE | https://www.googleapis.com/books/v1/volumes?q=%22%22&key=AIzaSyDHf13fXJVq1r_pLq_TAIonZx6xvIaY_sg | GOOGLE_BOOKS_KEY | |
 
 ## 가져가는 법(받는 사람이 할 일)
 1. 이 PR의 Files changed를 확인하고 리뷰 코멘트를 남긴 뒤 Merge합니다.
