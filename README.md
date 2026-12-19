@@ -39,11 +39,11 @@
 
 | 받아 간 사람 아이디 | PR 링크 |
 |---|---|
-| tnals0522 | |
-| nazign | |
-| binbin-ai | |
-| bowmouse | |
-| nope1015 | |
+| tnals0522 |  |
+| nazign |  |
+| binbin-ai |  |
+| bowmouse |  |
+| nope1015 | https://github.com/nope1015/web-final/tree/main |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
 
@@ -53,7 +53,7 @@
 | nazign | 날씨네(Nal-cine) | |
 | binbin-ai | 개봉일에 어떤 사건이? | |
 | bowmouse | 무비 앤 북 | |
-| nope1015 | HOVIE | |
+| nope1015 | HOVIE | https://github.com/nope1015/web-final/tree/main |
 
 ## 첫 사용자 의견과 고친 것
 - 받은 의견 3줄 : 없음
