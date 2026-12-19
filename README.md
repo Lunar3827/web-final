@@ -42,7 +42,7 @@
 | tnals0522 | https://github.com/tnals0522/web-final/tree/main/pages |
 | nazign |  |
 | binbin-ai | https://github.com/binbin-ai/web-final/tree/main/pages |
-| bowmouse |  |
+| bowmouse | https://github.com/bowmouse/web-final/tree/main/pages |
 | nope1015 | https://github.com/nope1015/web-final/tree/main/pages |
 
 받은 PR(인바운드: 내 사이트 메뉴에 단 동료 페이지)
@@ -52,7 +52,7 @@
 | tnals0522 | MUPIKC | https://github.com/tnals0522/web-final/tree/main/pages |
 | nazign | 날씨네(Nal-cine) | |
 | binbin-ai | 개봉일에 어떤 사건이? | https://github.com/binbin-ai/web-final/tree/main/pages |
-| bowmouse | 무비 앤 북 | |
+| bowmouse | 무비 앤 북 | https://github.com/bowmouse/web-final/tree/main/pages |
 | nope1015 | HOVIE | https://github.com/nope1015/web-final/tree/main/pages |
 
 ## 첫 사용자 의견과 고친 것
